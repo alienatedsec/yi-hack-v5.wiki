@@ -47,7 +47,7 @@ If this is not corrected, the CSS and js are missing on the camera frontend.
 
 ## Hi Camera SDK & Drivers Dependencies
 ```
-sudo apt install libbsd-dev lib32z1 lib32stdc++6-6-dbg u-boot-tools zlib1g-dev libncurses5-dev libncursesw5-dev uuid-dev flex bison byacc make m4 openssl zlib libcrypto
+sudo apt install gcc-arm-linux-gnueabi libbsd-dev lib32z1 lib32stdc++6-6-dbg u-boot-tools zlib1g-dev libncurses5-dev libncursesw5-dev uuid-dev flex bison byacc make m4 openssl zlib libcrypto
 ```
 
 ## Install Tutorials for Hi SDK Setup
