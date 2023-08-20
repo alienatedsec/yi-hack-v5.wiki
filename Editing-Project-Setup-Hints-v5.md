@@ -125,16 +125,21 @@ Now on the out folder at the root level, you can find the packaged firmwares
 * yi_outdoor -> home_h30 and rootfs_h30
 
 ## Flash camera
-You must use a mirco sd card, place the images on the card, and put them on the camera.
-After 30sec of yellow flashing, the new firmware is placed.
-You can remove the images from the sd card and the sd card from the camera if not used to save videos or place additional libs and scripts.
+- You must use a micro sd card, place the images on the card, and put them on the camera. 
+- This hack has a camera (baseline) and SD hack versions
+- This hack requires baseline [`0.3.8`](https://github.com/alienatedsec/yi-hack-v5/releases/tag/0.3.8) on the camera to flash any SD hack later versions.
 
-Please ensure the following:
-* (1) you have yi camera
+- After 30sec of yellow flashing, the new firmware is placed.
+- You need to have an SD card with the `yi-hack-v5` folder at all times in order to use the hack
+- More about this hack version can be found at [#267](https://github.com/alienatedsec/yi-hack-v5/discussions/267) and [#279](https://github.com/alienatedsec/yi-hack-v5/issues/279)
+
+In order to flash the baseload correctly, please ensure the following:
+* (1) you have a compatible Yi camera
 * (2) you are using an SD card of max 16GB or less
 * (3) your SD card is formatted to FAT32
-* (4) the file names stored on SD root are exactly "rootfs_xxx" and "home_xxx"
+* (4) the file names for baseline `0.3.8` stored on SD root are exactly "rootfs_xxx" and "home_xxx" - Additionally, the `yi-hack-v5` needs to be in the same location
 * (5) sometimes, if you use a Windows computer, it tends to rename downloaded files to, e.g. "rootfs_xxx (2)" etc. Make sure your files on the SD card are named exactly "rootfs_xxx" and "home_xxx"
 * (6) Insert the SD card, power cycle the camera and ensure that you don't interrupt the process.
 * (7) On the boot-up, the camera should be yellow blinking
-* (8) Firmware should be in place now
+* (8) Firmware baseload should be in place now
+* (9) Load the latest version using WebUI afterwards
