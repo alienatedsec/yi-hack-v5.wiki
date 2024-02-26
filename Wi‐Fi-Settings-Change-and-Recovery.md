@@ -10,3 +10,14 @@ The reason for the above steps is described [in this comment.](https://github.co
 - Power ON your camera
 
 The case was discussed along the issue [#350](https://github.com/alienatedsec/yi-hack-v5/issues/350) if you need more details.
+
+### Recover the Wi-Fi settings on your camera (manual method)
+
+Once you change the Wi-Fi settings using WebUI, it will create a backup of the previous configuration on the SD - Example `/tmp/sd/mtdblock2_20240219070942.bin`
+
+If your WiFi - Credentials were incorrect and something is not working as intended, you can recover the settings:
+- Create a folder called `recover` on your SD card
+- Rename the backup file from `mtdblock2_20240219070942.bin` to `mtdblock2_recover.bin`
+- Copy `mtdblock2_recover.bin` onto the `recover` folder
+- Boot your camera
+
